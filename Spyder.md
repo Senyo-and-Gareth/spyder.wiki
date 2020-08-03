@@ -1,1 +1,0 @@
-Spyder is a project that aims to replicate the capabilities of [Archillect](https://archillect.com/about).
